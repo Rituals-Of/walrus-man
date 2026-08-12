@@ -1,0 +1,16 @@
+{
+  "ritual": "biafral-grammar-publication",
+  "performedAt": "2026-08-12",
+  "prs": [
+    { "repo": "SKILL-OF/worktree-stewardship",    "pr": "https://github.com/SKILL-OF/worktree-stewardship/pull/1",         "branch": "feature/biafral-grammar",        "description": "Primary publication: worktree type grammar, .git file vs dir detection, AS path placement" },
+    { "repo": "SKILL-OF/agent-branch-ownership",  "pr": "https://github.com/SKILL-OF/agent-branch-ownership/pull/1",       "branch": "feature/biafral-grammar",        "description": "Primary publication: 4-register grammar, start-point provenance, worker/integrator roles, BIAFRAL acronym" },
+    { "repo": "SKILL-OF/instance-identification", "pr": "https://github.com/SKILL-OF/instance-identification/pull/36",     "branch": "feature/biafral-path-identity",  "description": "Extension: BIAFRAL path-as-identity section appended; boundary with session identity clarified" },
+    { "repo": "DashBOrg-of/dashborg-of",          "pr": "https://github.com/DashBOrg-of/dashborg-of/pull/3",              "branch": "feature/biafral-depth-scanning", "description": "Contract extension: depth scanning, integration-chain-broken promise state, worker/integrator scan depth knob" }
+  ],
+  "pushed": [
+    "repos-of/repos-of"
+  ],
+  "remaining": [
+    "DashBOrg-of/walrus-man: lib/promises.mjs recursive depth scanning — implementation deferred pending dashborg-of PR merge"
+  ]
+}
